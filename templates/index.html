@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>NEXORA AI | Intelligence Beyond Answers</title>
+
+    <link rel="stylesheet"
+          href="/static/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🧠 NEXORA AI</h1>
+        <p>Intelligence Beyond Answers</p>
+    </header>
+
+    <main>
+
+        <!-- AI CHATBOT -->
+
+        <section class="panel">
+
+            <h2>🤖 NEXORA Assistant</h2>
+
+            <div id="chat-box"
+                 aria-live="polite"></div>
+
+            <form id="chat-form">
+
+                <input
+                    type="text"
+                    id="message"
+                    placeholder="Ask NEXORA anything..."
+                    maxlength="5000"
+                    required
+                >
+
+                <button type="submit">
+                    Send
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <!-- DECISION DNA ENGINE -->
+
+        <section class="panel">
+
+            <h2>🧬 Decision DNA Engine</h2>
+
+            <p>
+                Analyze decisions, discover risks,
+                and identify hidden contradictions.
+            </p>
+
+            <form id="decision-form">
+
+                <label for="goal">
+                    🎯 Your Goal
+                </label>
+
+                <input
+                    type="text"
+                    id="goal"
+                    placeholder="What do you want to achieve?"
+                    maxlength="5000"
+                    required
+                >
+
+
+                <label for="decision">
+                    💡 Your Decision
+                </label>
+
+                <textarea
+                    id="decision"
+                    placeholder="What are you planning to do?"
+                    maxlength="5000"
+                    required
+                ></textarea>
+
+
+                <label for="reasoning">
+                    🧠 Your Reasoning
+                </label>
+
+                <textarea
+                    id="reasoning"
+                    placeholder="Why did you choose this decision?"
+                    maxlength="5000"
+                    required
+                ></textarea>
+
+
+                <button type="submit" id="scan-button">
+                    🔍 Analyze Decision
+                </button>
+
+            </form>
+
+
+            <h3>📊 AI Analysis</h3>
+
+            <div id="analysis"
+                 aria-live="polite">
+                Your decision analysis will appear here.
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <script src="/static/script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,136 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #080b16;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    text-align: center;
+    padding: 30px 15px;
+    background: #10182b;
+    border-bottom: 1px solid #293858;
+}
+
+h1 {
+    color: #44d9ff;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #a6b7d2;
+}
+
+main {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(min(100%, 350px), 1fr)
+    );
+    gap: 25px;
+    padding: 25px;
+    max-width: 1400px;
+    margin: auto;
+}
+
+.panel {
+    background: #121a2c;
+    border: 1px solid #273b5e;
+    border-radius: 16px;
+    padding: 25px;
+    min-width: 0;
+}
+
+h2 {
+    color: #54ddff;
+}
+
+#chat-box {
+    height: 350px;
+    overflow-y: auto;
+    background: #080e1c;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.message {
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.user {
+    background: #153b69;
+}
+
+.assistant {
+    background: #243049;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0;
+    background: #080e1c;
+    color: white;
+    border: 1px solid #334c70;
+    border-radius: 8px;
+    font: inherit;
+}
+
+textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+}
+
+button {
+    padding: 13px 20px;
+    background: #24c8ff;
+    color: #06111f;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #69ddff;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+#analysis {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    line-height: 1.6;
+    background: #080e1c;
+    border-radius: 10px;
+    padding: 15px;
+    min-height: 80px;
+}
+
+@media (max-width: 600px) {
+    main {
+        padding: 12px;
+    }
+
+    .panel {
+        padding: 15px;
+    }
+}
